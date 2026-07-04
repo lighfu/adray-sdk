@@ -12,11 +12,25 @@ public sealed class SlotSelector
     private readonly Func<double> _random;
     private readonly Dictionary<string, int> _rotateIndex = new(StringComparer.Ordinal);
 
-    /// <param name="random">[0,1) を返す乱数源。null なら Random.Shared.NextDouble。</param>
+    /// <param name="random">[0,1) を返す乱数源。null なら既定の共有乱数。</param>
     public SlotSelector(Func<double>? random = null)
     {
-        _random = random ?? Random.Shared.NextDouble;
+        _random = random ?? DefaultNextDouble;
     }
+
+#if NET6_0_OR_GREATER
+    private static double DefaultNextDouble() => Random.Shared.NextDouble();
+#else
+    // netstandard2.0 には Random.Shared が無いためスレッドローカルの Random で代替する
+    [ThreadStatic]
+    private static Random? _threadRandom;
+
+    private static double DefaultNextDouble()
+    {
+        _threadRandom ??= new Random(unchecked(Environment.TickCount * 31 + Environment.CurrentManagedThreadId));
+        return _threadRandom.NextDouble();
+    }
+#endif
 
     /// <summary>
     /// slot が存在しない・対象 0 件なら null。enabled かつ schedule 有効(now)の広告のみ対象。
