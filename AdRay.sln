@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdRay.Sdk", "dotnet\AdRay.S
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdRay.Sdk.Tests", "dotnet\AdRay.Sdk.Tests\AdRay.Sdk.Tests.csproj", "{2D7F9892-221D-4D84-A988-00F2E45658ED}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AdRay.Wpf", "dotnet\AdRay.Wpf\AdRay.Wpf.csproj", "{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -43,6 +45,18 @@ Global
 		{2D7F9892-221D-4D84-A988-00F2E45658ED}.Release|x64.Build.0 = Release|Any CPU
 		{2D7F9892-221D-4D84-A988-00F2E45658ED}.Release|x86.ActiveCfg = Release|Any CPU
 		{2D7F9892-221D-4D84-A988-00F2E45658ED}.Release|x86.Build.0 = Release|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Debug|x64.Build.0 = Debug|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Debug|x86.Build.0 = Debug|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Release|x64.ActiveCfg = Release|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Release|x64.Build.0 = Release|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Release|x86.ActiveCfg = Release|Any CPU
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -50,5 +64,6 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{A19A1F62-64B5-4DD8-9EF3-19F06DBA0F9A} = {71E6E750-85FD-B5BC-4321-E01377EC6231}
 		{2D7F9892-221D-4D84-A988-00F2E45658ED} = {71E6E750-85FD-B5BC-4321-E01377EC6231}
+		{7F42D6C1-7186-46DF-BBE4-161EDA4627DD} = {71E6E750-85FD-B5BC-4321-E01377EC6231}
 	EndGlobalSection
 EndGlobal
