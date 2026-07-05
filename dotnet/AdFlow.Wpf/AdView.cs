@@ -144,6 +144,10 @@ public sealed class AdView : Control
         var slot = SlotId;
         if (client == null || string.IsNullOrEmpty(slot))
         {
+            // Client/SlotId が外れたら進行中の取得を止めて広告を消す（折り畳む）。
+            // 例: ライセンス済み(Pro) で Client=null に切り替わったとき、表示中の広告を確実に消す。
+            _loadCts?.Cancel();
+            Ad = null;
             return;
         }
 
