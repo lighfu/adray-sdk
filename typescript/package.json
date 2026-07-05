@@ -1,14 +1,14 @@
 {
-  "name": "adray-sdk",
+  "name": "adflow-sdk",
   "version": "1.0.0",
-  "description": "AdRay 広告プラットフォームの TypeScript 参照 SDK（manifest 取得＋スロット選択＋GA4 計測）",
+  "description": "AdFlow 広告プラットフォームの TypeScript 参照 SDK（manifest 取得＋スロット選択＋GA4 計測）",
   "type": "module",
   "license": "MIT",
   "exports": {
-    ".": "./src/adray.ts"
+    ".": "./src/adflow.ts"
   },
   "scripts": {
-    "test": "node --experimental-strip-types --test src/adray.test.ts",
+    "test": "node --experimental-strip-types --test src/adflow.test.ts",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {

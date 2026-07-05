@@ -1,4 +1,4 @@
-"""AdRay Python 参照実装のスロット選択テスト（標準ライブラリ unittest・pip 不要）。
+"""AdFlow Python 参照実装のスロット選択テスト（標準ライブラリ unittest・pip 不要）。
 
 ネットワークは使わず、ローカルのサンプル manifest で選択規則を検証する。
 """
@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 # リポジトリの python/ をインポートパスに追加（pip install 不要で実行するため）
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from adray import (  # noqa: E402
+from adflow import (  # noqa: E402
     empty_manifest,
     get_ad,
     parse_manifest,
@@ -123,12 +123,12 @@ class SlotSelectionTests(unittest.TestCase):
 
     def test_resolve_image_uri(self):
         self.assertEqual(
-            resolve_image_uri("https://cdn.example.com/adray-content", self.m.ads["a"]),
-            "https://cdn.example.com/adray-content/ads/a/banner.svg",
+            resolve_image_uri("https://cdn.example.com/adflow-content", self.m.ads["a"]),
+            "https://cdn.example.com/adflow-content/ads/a/banner.svg",
         )
         self.assertEqual(
-            resolve_image_uri("https://cdn.example.com/adray-content/", self.m.ads["b"]),
-            "https://cdn.example.com/adray-content/ads/b/square.svg",
+            resolve_image_uri("https://cdn.example.com/adflow-content/", self.m.ads["b"]),
+            "https://cdn.example.com/adflow-content/ads/b/square.svg",
         )
         with self.assertRaises(ValueError):
             resolve_image_uri("https://cdn.example.com/", self.m.ads["future"])

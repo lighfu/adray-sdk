@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "adray"
+name = "adflow"
 version = "1.0.0"
-description = "AdRay 広告プラットフォームの Python 参照 SDK（manifest 取得＋スロット選択＋GA4 計測）"
+description = "AdFlow 広告プラットフォームの Python 参照 SDK（manifest 取得＋スロット選択＋GA4 計測）"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -17,4 +17,4 @@ dependencies = []
 requests = ["requests>=2.0"]
 
 [tool.setuptools.packages.find]
-include = ["adray*"]
+include = ["adflow*"]

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- WPF 描画レイヤー。Windows 前提の net9.0-windows -->
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>AdFlow.Wpf</RootNamespace>
+    <AssemblyName>AdFlow.Wpf</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- コア SDK（UI 非依存）を参照 -->
+    <ProjectReference Include="..\AdFlow.Sdk\AdFlow.Sdk.csproj" />
+  </ItemGroup>
+
+</Project>
